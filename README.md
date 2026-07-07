@@ -1,3 +1,4 @@
+[English](README_en.md)
 # Firefox-User.js
 Конфиг для Firefox на Linux. Направлен на приватность без потери удобства.
 
